@@ -32,6 +32,7 @@ import { ChecklistInteractive } from './components/ChecklistInteractive';
 import { KeyTakeaways } from './components/KeyTakeaways';
 import { QuickToc } from './components/QuickToc';
 import { ChapterNavFooter } from './components/ChapterNavFooter';
+import { SummaryField, FaqAuthor } from './components/UpgradeSections';
 
 export default function App() {
   const [scrollProgress, setScrollProgress] = useState(0);
@@ -137,6 +138,7 @@ export default function App() {
 
         {/* Table of Contents Component */}
         <QuickToc />
+        <SummaryField />
 
         {/* ================================================== */}
         {/* 2. CORE PHILOSOPHY & FOUNDATIONAL PRINCIPLES */}
@@ -1069,6 +1071,7 @@ export default function App() {
         {/* ================================================== */}
         {/* 15. CHAPTER NAVIGATION & FOOTER */}
         {/* ================================================== */}
+        <FaqAuthor />
         <ChapterNavFooter />
       </main>
     </div>
