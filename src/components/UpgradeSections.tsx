@@ -27,14 +27,13 @@ const FAQS:{q:string;a:React.ReactNode}[]=[
 {q:'離線地圖沒有等高線可以嗎？',a:<>不可以。沒有等高線看不出陡緩與地形，只會看有沒有在路徑上，是常見錯誤。出發前下載含等高線離線地圖並測試。</>},
 ];
 export const FaqAuthor: React.FC=()=>(
-<section aria-label="常見問題與作者" className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+<section aria-label="常見問題與參考來源" className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
 <div className="rounded-2xl border border-slate-700/80 bg-slate-900/60 p-6 sm:p-8">
 <h2 className="text-xl font-black text-slate-100 mb-4">登山導航進階常見問題</h2>
-<div className="space-y-5 mb-8">{FAQS.map(f=>(<div key={f.q}><h3 className="font-bold text-slate-100 mb-1.5">{f.q}</h3><p className="text-sm text-slate-300 leading-relaxed">{f.a}</p></div>))}</div>
+<div className="space-y-3 mb-8">{FAQS.map(f=>(<details key={f.q} className="border border-slate-800 rounded-xl bg-slate-950/50 px-4 py-3"><summary className="cursor-pointer"><h3 className="inline font-bold text-slate-100">{f.q}</h3></summary><p className="mt-2 text-sm text-slate-300 leading-relaxed">{f.a}</p></details>))}</div>
 <div className="border border-slate-800 rounded-xl bg-slate-950/50 p-5">
-<h2 className="text-lg font-bold text-slate-100 mb-3">作者與延伸閱讀</h2>
-<p className="text-sm text-slate-300 leading-relaxed mb-3">本章由亞馬遜國家山岳協會領隊林裕彥整理，超過 10 年帶隊經驗，百岳不重複完登 3 次。山域嚮導專業人員證書：運動部全民運動署核發，證書編號 114TG040046，有效期限至民國 118 年 10 月 30 日。基本救命術（BLS）：中華民國紅十字會訓練認證。野外進階急救訓練（WAFA）：台灣野外地區緊急救護協會頒發，證書編號 WAFA115026，有效期限至民國 118 年 3 月 24 日。</p>
-<p className="text-sm text-slate-300 leading-relaxed mb-3">本章參照官方來源包括國家公園署入園規定、警政署入山申請、中央氣象署氣象預報與消防署山域救援資訊。法規、路況與天氣請一律以主管機關最新公告為準。最後更新：2026 年 12 月，適用範圍：台灣中高海拔山區。</p>
+<h2 className="text-lg font-bold text-slate-100 mb-3">參考來源與延伸閱讀</h2>
+<p className="text-sm text-slate-300 leading-relaxed mb-3">本章參照官方來源包括國家公園署入園規定、警政署入山申請、中央氣象署氣象預報與消防署山域救援資訊。法規、路況與天氣請一律以主管機關最新公告為準。適用範圍：台灣中高海拔山區。</p>
 <p className="text-sm text-slate-300 leading-relaxed">延伸閱讀：<a className={linkCls} href="/intro">登山入門教學</a>、<a className={linkCls} href="/chapter03/">登山地圖與導航</a>、<a className={linkCls} href="/chapter13/">GPX 教學</a>、<a className={linkCls} href="/chapter26/">登山迷路怎麼辦</a>。</p>
 </div>
 </div>

@@ -117,6 +117,25 @@ export default function App() {
               登山導航與地圖應用進階
             </h1>
 
+            {/* 作者與更新日期 */}
+            <div className="mt-5 text-sm text-slate-300">
+              <p className="mb-2">林裕彥（亞馬遜國家山岳協會領隊）整理｜更新日期：<time dateTime="2026-12-13">2026-12-13</time></p>
+              <details className="border border-slate-800 rounded-xl bg-slate-900/60 px-4 py-3">
+                <summary className="cursor-pointer font-semibold text-emerald-300">作者經歷與資格</summary>
+                <div className="mt-3 space-y-2 leading-relaxed">
+                  <p>本專區由亞馬遜國家山岳協會領隊林裕彥整理。</p>
+                  <p>林裕彥擁有超過 10 年的登山帶隊經驗，帶隊路線涵蓋入門百岳、進階百岳、百岳長程縱走，以及多條高難度極端路線與探勘路線，個人百岳不重複完登次數達 3 次。</p>
+                  <p>專業資格與訓練包括：</p>
+                  <ul className="list-disc pl-5 space-y-1">
+                    <li>山域嚮導專業人員證書：運動部全民運動署核發，證書編號 114TG040046，有效期限至民國 118 年 10 月 30 日。</li>
+                    <li>基本救命術（BLS）：中華民國紅十字會訓練認證。</li>
+                    <li>野外進階急救訓練（WAFA）：台灣野外地區緊急救護協會頒發，證書編號 WAFA115026，有效期限至民國 118 年 3 月 24 日。</li>
+                  </ul>
+                  <p>本專區內容結合多年實際帶隊經驗、山域安全管理、路線實務與專業訓練，提供登山知識、風險辨識及安全管理等資訊，作為山友規劃行程與提升登山能力的參考。</p>
+                </div>
+              </details>
+            </div>
+
             {/* Core Golden Rule Quote */}
             <div className="mt-6 rounded-xl border-l-4 border-emerald-500 bg-slate-900/80 p-4 sm:p-5">
               <p className="text-lg sm:text-2xl font-bold text-emerald-300 italic tracking-wide">
